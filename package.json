@@ -1,0 +1,50 @@
+{
+  "name": "hwg-guard",
+  "version": "0.1.0",
+  "description": "Regex-based backstop for German Heilmittelwerbegesetz (HWG) & EU Regulation 1924/2006 compliance. Flags medical claims, healing promises and unsafe health language in AI-generated marketing copy for food, supplements and cosmetics.",
+  "keywords": [
+    "hwg",
+    "heilmittelwerbegesetz",
+    "compliance",
+    "dsgvo",
+    "health-claims",
+    "regulation-1924-2006",
+    "germany",
+    "dach",
+    "n8n",
+    "claude",
+    "llm-guardrail",
+    "content-moderation",
+    "legal-tech",
+    "marketing-compliance"
+  ],
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "types": "./index.d.ts"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "README.de.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/patterns.test.js",
+    "demo": "node examples/cli-demo.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pasco1280/hwg-guard.git"
+  },
+  "homepage": "https://wrlz.ai/case/tausendkraut/",
+  "author": "Pascal Jäger <pascal@wrlz.ai> (https://wrlz.ai)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
